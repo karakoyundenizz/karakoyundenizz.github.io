@@ -516,10 +516,7 @@
 .vine-ground .guest-acorns .guest-bubble { left: auto; right: -4px; translate: 0 0; transform-origin: bottom right; }
 /* yuva gökyüzü şeridinde, "me!" kartının kenarına oturuyor */
 .vine-deco .guest-nest { right: 146px; bottom: -10px; width: 64px; z-index: 2; pointer-events: auto; }
-.vine-ground .dog,
-.vine-ground .robot { position: absolute; transform: none; }
-.vine-ground .dog { bottom: 30px; left: 18%; width: 88px; }
-.vine-ground .robot { bottom: 22px; right: 12%; width: 94px; }
+.vine-ground .dog { position: absolute; transform: none; bottom: 30px; left: 14%; width: 72px; }
 .vine::before {
   content: "";
   position: absolute;

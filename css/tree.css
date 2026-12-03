@@ -588,7 +588,7 @@ html.raining .cloud .puddle {
 /* Ateş */
 .dog {
   position: absolute;
-  width: 116px;
+  width: 94px;
   transform: translate(-50%, -100%);
   z-index: var(--z-friend);
   border: none;
@@ -664,78 +664,6 @@ html.raining .cloud .puddle {
 .dog:hover .dog-bubble,
 .dog:focus-visible .dog-bubble,
 .dog.barking .dog-bubble { opacity: 1; scale: 1; }
-
-/* robot arkadaş */
-.robot {
-  position: absolute;
-  width: 128px;
-  transform: translate(-50%, -100%);
-  z-index: var(--z-friend);
-  border: none;
-  background: none;
-  padding: 0;
-  cursor: pointer;
-}
-/* üstten taşabiliyor (zıplarken anten) ama alttan taşmıyor
-   yoksa çalının altından gövdesi ve kolu görünüyor */
-.robot svg { width: 100%; height: auto; overflow: visible; clip-path: inset(-60px -40px 0 -40px); }
-.robot-figure {
-  transform: translateY(30px);
-  transition: transform 0.3s var(--pop);
-}
-.robot:hover .robot-figure,
-.robot:focus-visible .robot-figure,
-.robot.cheering .robot-figure { transform: translateY(0); }
-.robot.cheering .robot-figure { animation: robot-hop 0.55s var(--pop); }
-/* kol normalde aşağıda, çalının arkasında. çıkınca el sallıyor */
-.robot-arm {
-  transform-origin: 30px 78px;
-  transform: rotate(-115deg);
-  transition: transform 0.35s var(--pop) 0.05s;
-}
-.robot:hover .robot-arm,
-.robot:focus-visible .robot-arm,
-.robot.cheering .robot-arm { transform: rotate(0deg); animation: robot-wave 0.7s ease-in-out 0.4s infinite alternate; }
-@keyframes robot-wave {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(16deg); }
-}
-.robot-eyes { transform-box: fill-box; transform-origin: center; animation: dog-blink 6.5s linear 1.3s infinite; }
-@keyframes robot-hop {
-  0%, 100% { transform: translateY(0); }
-  45% { transform: translateY(-16px); }
-}
-.robot-bubble {
-  position: absolute;
-  bottom: calc(100% + 4px);
-  left: 50%;
-  translate: -50% 0;
-  white-space: nowrap;
-  font-family: var(--font-hand);
-  font-size: 1rem;
-  color: var(--ink);
-  background: var(--white);
-  border: 2.5px solid var(--ink);
-  border-radius: 16px 18px 17px 15px / 15px 17px 16px 18px;
-  padding: 5px 12px;
-  box-shadow: 3px 3px 0 rgba(43, 33, 25, 0.16);
-  opacity: 0;
-  scale: 0.6;
-  transform-origin: bottom center;
-  transition: opacity 0.2s ease, scale 0.25s var(--pop);
-  pointer-events: none;
-}
-.robot:hover .robot-bubble,
-.robot:focus-visible .robot-bubble,
-.robot.cheering .robot-bubble { opacity: 1; scale: 1; }
-
-/* gözleri gece parlıyor, sonuçta robot */
-[data-theme="night"] .robot-eye { fill: #7FF7E0; }
-[data-theme="night"] .robot-smile { stroke: #7FF7E0; }
-[data-theme="night"] .robot-antenna {
-  fill: #FFD166;
-  filter: drop-shadow(0 0 4px rgba(255, 209, 102, 0.9));
-}
 
 /* misafirler: burger, palamutlar, yuva. js/guests.js kuruyor
    balon Ateş'inkiyle aynı, sadece lafı js değiştiriyor */
@@ -818,7 +746,6 @@ body.panel-open .bee,
 body.panel-open .bee-wing,
 body.panel-open .dog-tail,
 body.panel-open .dog-eye,
-body.panel-open .robot-eyes,
 body.panel-open .bird svg,
 body.panel-open .bird-tail,
 body.panel-open .bird-eye,
@@ -832,8 +759,7 @@ body.panel-open .leaf-group.open .node.leaf { animation-play-state: paused; }
 @media (prefers-reduced-motion: reduce) {
   .sun-rays, .cloud-1, .cloud-2, .pollen,
   .bee-orbit, .bee, .bee-wing,
-  .dog-tail, .dog-eye, .robot.cheering .robot-figure,
-  .robot-eyes, .robot:hover .robot-arm, .robot.cheering .robot-arm,
+  .dog-tail, .dog-eye,
   .bird svg, .bird-tail, .bird-eye, .bird.landed .bird-tilt,
   [data-theme="night"] .bird:not(.flying) svg,
   .burger-eye, .acorn-eye, .egg-eye,

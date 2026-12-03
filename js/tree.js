@@ -40,42 +40,6 @@ window.PORTFOLIO.SPRITES = {
     '<path d="M51.6 27.4 C 54.6 24.6, 59.4 24.4, 62.6 26.6 M77.4 26.6 C 80.6 24.4, 85.4 24.6, 88.4 27.4" fill="none" stroke="#5A3722" stroke-width="2.4" stroke-linecap="round"/>' +
     '</g>' +
     "</svg>",
-  // kafası eski bi tüplü monitör, yüzü ekranda. kol sadece el sallarken çıkıyor
-  robot:
-    '<svg viewBox="0 0 110 120" aria-hidden="true">' +
-    '<g class="robot-figure">' +
-    '<g class="robot-arm"><path d="M30 78 L 17 70 L 13 52" fill="none" stroke="#2B2119" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 78 L 17 70 L 13 52" fill="none" stroke="#9AA4AC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17" cy="70" r="3.6" fill="#F4B942" stroke="#2B2119" stroke-width="2.2"/><path d="M7.4 47 C 6 40, 12 37, 15 41 M18.6 47 C 21.6 42, 18 36.6, 13.6 38" fill="none" stroke="#2B2119" stroke-width="3" stroke-linecap="round"/><circle cx="13" cy="50" r="4.2" fill="#8E979F" stroke="#2B2119" stroke-width="2.4"/></g>' +
-    '<path d="M80 78 L 93 86 L 95 100" fill="none" stroke="#2B2119" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M80 78 L 93 86 L 95 100" fill="none" stroke="#9AA4AC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>' +
-    '<path d="M55 20 L 50.4 17.6 L 59.6 15 L 50.4 12.4 L 57 10" fill="none" stroke="#2B2119" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>' +
-    '<circle class="robot-antenna" cx="57.6" cy="6.6" r="4.6" fill="#F4B942" stroke="#2B2119" stroke-width="2.6"/>' +
-    '<rect x="46" y="60" width="18" height="9" fill="#7C858D" stroke="#2B2119" stroke-width="2.6"/>' +
-    '<path d="M46 64.6 H 64" stroke="#2B2119" stroke-width="1.6" opacity="0.6"/>' +
-    '<path d="M35 69 H 75 C 80 69, 83 72, 83 77 V 104 H 27 V 77 C 27 72, 30 69, 35 69 Z" fill="#AEB6BD" stroke="#2B2119" stroke-width="3.2" stroke-linejoin="round"/>' +
-    '<path d="M76 71 C 79 72, 80.6 74, 80.6 77 V 104 H 73 V 71 Z" fill="#8E979F" opacity="0.7"/>' +
-    '<circle cx="42" cy="82" r="6.4" fill="#FFFDF8" stroke="#2B2119" stroke-width="2.4"/>' +
-    '<path d="M42 82 L 45.6 78.6" stroke="#8B1E3F" stroke-width="2" stroke-linecap="round"/><circle cx="42" cy="82" r="1.2" fill="#2B2119"/>' +
-    '<circle cx="56" cy="78" r="2.5" fill="#8B1E3F" stroke="#2B2119" stroke-width="1.6"/><circle cx="63.4" cy="78" r="2.5" fill="#F4B942" stroke="#2B2119" stroke-width="1.6"/><circle cx="70.8" cy="78" r="2.5" fill="#5eead4" stroke="#2B2119" stroke-width="1.6"/>' +
-    '<path d="M54 85.6 H 72 M54 89.6 H 72" stroke="#2B2119" stroke-width="1.8" stroke-linecap="round" opacity="0.55"/>' +
-    '<rect x="19.4" y="33" width="9" height="14" rx="3" fill="#8E979F" stroke="#2B2119" stroke-width="2.6"/>' +
-    '<rect x="81.6" y="33" width="9" height="14" rx="3" fill="#8E979F" stroke="#2B2119" stroke-width="2.6"/>' +
-    '<rect x="26" y="19" width="58" height="42" rx="11" fill="#C3CCD3" stroke="#2B2119" stroke-width="3.2"/>' +
-    '<path d="M76 21.4 C 80 22.6, 81.6 26, 81.6 30 V 50 C 81.6 54.6, 79.6 57.6, 75 58.6 Z" fill="#9AA4AC" opacity="0.75"/>' +
-    '<path d="M33 23.4 H 62" stroke="#FFFDF8" stroke-width="2" stroke-linecap="round" opacity="0.8"/>' +
-    '<rect x="31.6" y="26" width="42" height="29" rx="7.5" fill="#1F2B35" stroke="#2B2119" stroke-width="2.6"/>' +
-    '<path d="M36 51 L 47 29 H 53 L 42 51 Z" fill="#FFFDF8" opacity="0.08"/>' +
-    '<g class="robot-eyes"><circle class="robot-eye" cx="44" cy="38.6" r="6" fill="#EFFFFB"/><circle class="robot-eye" cx="61" cy="38.6" r="6" fill="#EFFFFB"/><circle cx="42.6" cy="39.2" r="2.4" fill="#1F2B35"/><circle cx="59.6" cy="39.2" r="2.4" fill="#1F2B35"/></g>' +
-    '<path class="robot-smile" d="M47.6 48.4 C 50.6 51, 54.6 51, 57.6 48.4" fill="none" stroke="#EFFFFB" stroke-width="2.2" stroke-linecap="round"/>' +
-    '<circle cx="78" cy="30" r="1.6" fill="#8B1E3F"/><path d="M76 37 H 80 M76 41 H 80 M76 45 H 80" stroke="#2B2119" stroke-width="1.4" stroke-linecap="round" opacity="0.6"/>' +
-    '</g>' +
-    '<g class="robot-bush">' +
-    '<path d="M3 119 C -3 108, 4 97, 14 98 C 15 89, 28 85, 35 92 C 41 84, 55 86, 57 95 C 62 91, 70 92, 73 98 L 73 119 Z" fill="#4E9F3D" stroke="#2B2119" stroke-width="3" stroke-linejoin="round"/>' +
-    '<path d="M40 119 C 37 109, 45 101, 54 104 C 57 95, 71 93, 77 100 C 84 94, 97 97, 98 106 C 106 106, 110 113, 107 119 Z" fill="#7BB661" stroke="#2B2119" stroke-width="3" stroke-linejoin="round"/>' +
-    '<path d="M12 106 C 15 103, 19 103, 22 106 M26 99 C 29 96.6, 33 97, 35.6 100 M60 110 C 63 107.6, 67 108, 69.6 111 M82 104.6 C 85 102.6, 89 103, 91.6 106" fill="none" stroke="#2B2119" stroke-width="1.8" stroke-linecap="round" opacity="0.45"/>' +
-    '<circle cx="47" cy="99" r="3.4" fill="#F4B942" stroke="#2B2119" stroke-width="1.8"/><circle cx="47" cy="99" r="1" fill="#2B2119"/>' +
-    '<circle cx="89" cy="112" r="3" fill="#F6D5DE" stroke="#2B2119" stroke-width="1.8"/><circle cx="89" cy="112" r="0.9" fill="#8B1E3F"/>' +
-    '<circle cx="20" cy="113" r="2.6" fill="#FFFDF8" stroke="#2B2119" stroke-width="1.6"/>' +
-    '</g>' +
-    "</svg>",
   bike:
     '<svg viewBox="0 0 96 66" aria-hidden="true">' +
     '<g class="bike-wheel"><circle cx="19" cy="47" r="15" fill="#FFFDF8" stroke="#2B2119" stroke-width="3.2"/><circle cx="19" cy="47" r="10.8" fill="none" stroke="#2B2119" stroke-width="1.1" opacity="0.35"/><path d="M19 36.2 V57.8 M8.2 47 H29.8 M11.4 39.4 L26.6 54.6 M26.6 39.4 L11.4 54.6" stroke="#2B2119" stroke-width="1.2" opacity="0.45"/></g>' +
@@ -286,11 +250,13 @@ window.PORTFOLIO.RAIN_HTML =
       "</svg>";
   }
 
+  // yerdekiler tepeye eşit aralıkla yayılıyor: bisiklet, burger, ben,
+  // Ateş, palamutlar. ortada üst üste binince kalabalık duruyordu
   function buildDog(parent, layout) {
     var dog = el("button", "dog", parent);
     dog.type = "button";
     dog.setAttribute("aria-label", "Ateş the dog says woof");
-    dog.style.left = layout.root.x + 126 + "px";
+    dog.style.left = layout.root.x + 250 + "px";
     dog.style.top = layout.root.y - 26 + "px";
     dog.innerHTML =
       '<span class="dog-bubble" aria-hidden="true">woof! hire my human</span>' +
@@ -302,31 +268,14 @@ window.PORTFOLIO.RAIN_HTML =
     });
   }
 
-  // küçük robot arkadaş çalının arkasından bakıyor 🤖
-  function buildRobot(parent, layout) {
-    var robot = el("button", "robot", parent);
-    robot.type = "button";
-    robot.setAttribute("aria-label", "a little robot friend");
-    robot.style.left = layout.stageW - 250 + "px";
-    robot.style.top = layout.stageH - 64 + "px";
-    robot.innerHTML =
-      '<span class="robot-bubble" aria-hidden="true">good news, everyone!</span>' +
-      window.PORTFOLIO.SPRITES.robot;
-    robot.addEventListener("click", function () {
-      robot.classList.remove("cheering");
-      void robot.offsetWidth;
-      robot.classList.add("cheering");
-    });
-  }
-
   // misafirler (js/guests.js) tepelere dağılıyor, yuva gövdenin çatalında
   var NEST = { dx: 8, dy: 30, w: 104 };
   function buildGuests(parent, layout) {
     var G = window.PORTFOLIO.GUESTS;
     if (!G) return;
     [
-      ["burger", 618, 806],
-      ["acorns", 1152, 790],
+      ["burger", 530, 815],
+      ["acorns", 1330, 806],
       ["nest", layout.trunkTop.x + NEST.dx, layout.trunkTop.y + NEST.dy],
     ].forEach(function (g) {
       var btn = G.build(g[0], parent);
@@ -363,7 +312,7 @@ window.PORTFOLIO.RAIN_HTML =
     var btn = el("button", "game-launch", parent);
     btn.type = "button";
     btn.setAttribute("aria-label", "Play Deniz's bike ride — a tiny jumping game");
-    btn.style.left = "440px";
+    btn.style.left = "260px";
     btn.style.top = layout.stageH - 52 + "px";
     btn.innerHTML =
       window.PORTFOLIO.SPRITES.bike +
@@ -622,7 +571,6 @@ window.PORTFOLIO.RAIN_HTML =
     buildBee(stage, layoutResult);
     buildBird(stage, layoutResult);
     buildDog(stage, layoutResult);
-    buildRobot(stage, layoutResult);
     buildGuests(stage, layoutResult);
     buildBikeButton(stage, layoutResult);
     buildDecorations(stage, layoutResult);
