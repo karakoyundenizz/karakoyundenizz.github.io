@@ -740,6 +740,11 @@ window.PORTFOLIO.CONTENT = {
           ],
           tags: [],
           links: [],
+          model3d: {
+            src: "ates-3d/",
+            title: "Ateş in 3D",
+            caption: "3D model generated from one photo. Drag to turn him around. ",
+          },
           media: [
             { src: "assets/img/ates.webp", alt: "Ateş the dog", w: 900, h: 675 },
           ],

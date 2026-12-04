@@ -154,6 +154,25 @@
   font-weight: 700;
 }
 
+/* ateş'in 3d modeli, kartın içinde sticker çerçeveli */
+.model-frame { margin: 16px 0 6px; }
+.model-iframe {
+  display: block;
+  width: 100%;
+  height: 280px;
+  border: 3px solid var(--ink);
+  border-radius: 20px;
+  box-shadow: 3px 3px 0 rgba(43, 33, 25, 0.16);
+  background: var(--paper);
+}
+.model-cap {
+  margin-top: 6px;
+  font-family: var(--font-hand);
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+.model-full { white-space: nowrap; }
+
 .media-strip {
   display: flex;
   gap: 12px;

@@ -90,6 +90,22 @@ window.PORTFOLIO = window.PORTFOLIO || {};
       summary.textContent = item.summary;
     }
 
+    if (item.model3d) {
+      // 3d model ayrı sayfada, iframe ile. three.js sadece bu kart açılınca yükleniyor
+      var mf = el("figure", "model-frame", body);
+      var ifr = el("iframe", "model-iframe", mf);
+      ifr.src = item.model3d.src;
+      ifr.title = item.model3d.title || item.title + " in 3D";
+      ifr.loading = "lazy";
+      var cap = el("figcaption", "model-cap", mf);
+      cap.textContent = item.model3d.caption || "";
+      var full = el("a", "model-full", cap);
+      full.href = item.model3d.src;
+      full.target = "_blank";
+      full.rel = "noopener";
+      full.textContent = "full screen ↗";
+    }
+
     if (item.media && item.media.length) {
       var strip = el("div", "media-strip", body);
       strip.setAttribute("tabindex", "0");
