@@ -637,6 +637,18 @@ html.raining .cloud .puddle {
 [data-theme="night"] .dog .dog-bubble { font-size: 0; }
 [data-theme="night"] .dog .dog-bubble::after { content: "zzz… (still hire my human)"; font-size: 1rem; }
 .dog.barking svg { animation: dog-hop 0.5s var(--pop); }
+
+/* 3d Ateş (js/ates-mini.js): yüklenince çizimin yerine geçiyor */
+.dog.is-3d { width: 128px; }
+.dog.is-3d > svg { display: none; }
+.dog-3d {
+  display: block;
+  cursor: grab;
+  touch-action: pan-y; /* telefonda sayfa kaymaya devam etsin, yana sürükleyince dönsün */
+}
+.dog-3d:active { cursor: grabbing; }
+.dog.barking .dog-3d { animation: dog-hop 0.5s var(--pop); }
+[data-theme="night"] .dog-3d { filter: brightness(0.72) saturate(0.85); }
 @keyframes dog-hop {
   0%, 100% { translate: 0 0; }
   40% { translate: 0 -14px; }

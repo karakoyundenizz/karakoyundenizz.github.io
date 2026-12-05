@@ -605,5 +605,10 @@
 <script defer src="js/game.js"></script>
 <script defer src="js/atmosphere.js"></script>
 <script defer src="js/main.js"></script>
+<!-- 3d Ateş: three.js sadece ates-3d/vendor'dan, cdn yok -->
+<script type="importmap">
+{ "imports": { "three": "./ates-3d/vendor/three.module.min.js", "three/addons/": "./ates-3d/vendor/addons/" } }
+</script>
+<script type="module" src="js/ates-mini.js"></script>
 </body>
 </html>

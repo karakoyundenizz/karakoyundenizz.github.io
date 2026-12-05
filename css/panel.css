@@ -536,6 +536,7 @@
 /* yuva gökyüzü şeridinde, "me!" kartının kenarına oturuyor */
 .vine-deco .guest-nest { right: 146px; bottom: -10px; width: 64px; z-index: 2; pointer-events: auto; }
 .vine-ground .dog { position: absolute; transform: none; bottom: 30px; left: 14%; width: 72px; }
+.vine-ground .dog.is-3d { width: 100px; }
 .vine::before {
   content: "";
   position: absolute;
